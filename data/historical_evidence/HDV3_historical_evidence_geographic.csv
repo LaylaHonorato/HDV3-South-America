@@ -1,0 +1,307 @@
+﻿Record_ID,Ref_ID,First_author,Publication_year,Evidence_level,Map_location,Latitude,Longitude,Country,State_Department,Municipality,Specific_locality
+HDV_004,R002,Espinal,1998,E3,Chintadó,7.0673224,-77.2653623,Colombia,Chocó,Not specified,Chintadó
+HDV_005,R002,Espinal,1998,E3,Riosucio,7.4365576,-77.1122594,Colombia,Chocó,Riosucio,
+HDV_006,R002,Espinal,1998,E3,Tumaco,1.8062887,-78.7649814,Colombia,Nariño,Tumaco,Imbilí
+HDV_007,R002,Espinal,1998,E3,Ciénaga,11.0107899,-74.2516386,Colombia,Magdalena,Ciénaga,Riofrío
+HDV_008,R002,Espinal,1998,E3,Santa Rosalía,11.0107899,-74.2516386,Colombia,Magdalena,Ciénaga,Santa Rosalía
+HDV_009,R002,Espinal,1998,E3,Ciénaga,11.0107899,-74.2516386,Colombia,Magdalena,Ciénaga,Varela
+HDV_010,R002,Espinal,1998,E3,Julio Zawady,11.0107899,-74.2516386,Colombia,Magdalena,Ciénaga,Julio Zawady
+HDV_011,R003,Cabezas,2007,E3,Huanta,-12.5563049,-74.1215201,Peru,Ayacucho,Huanta,
+HDV_014,R005,Velasco,1987,E3,Santiago,-33.4376995,-70.6510671,Chile,NR,Santiago,Urban setting
+HDV_018,No1,Sjogren,1991,E3,Pucallpa,-8.3820737,-74.5387507,Peru,Ucayali,Pucallpa,"Misión Suiza, Caishuo-Pucallpa"
+HDV_019,1.0,Cabezas,2007,E3,Puesto Ampama,-3.2010052,-77.9380746,Peru,Amazonas,Not specified,Puesto Ampama
+HDV_020,2.0,León,1999,E3,Cochabamba,-17.2308941144999,-65.6186014093704,Bolivia,Cochabamba,Not specified,Chapare River; Misiones area
+HDV_023,6.0,Quintero,2001,E5,Amazonas,3.40124428300004,-65.7808434300727,Venezuela,Amazonas,Not specified,Amazon Basin / South Amerindian communities
+HDV_024,6.0,Quintero,2001,E4,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Sierra de Perijá
+HDV_025,6.0,Quintero,2001,E4,Caño Delgadito,8.7917154,-69.454794,Venezuela,Portuguesa,Not specified,Caño Delgadito
+HDV_026,6.0,Quintero,2001,E5,Caracas,10.5060934,-66.9146008,Venezuela,Capital District,Caracas,Caracas
+HDV_027,8.0,Díaz Lestrem,1988,E3,Buenos Aires,-34.5121516,-58.5248182,Argentina,Buenos Aires,Buenos Aires,Hospital de Enfermedades Infecciosas Francisco J. Muñiz
+HDV_028,9.0,Ljunggren,1985,E3,Bogotá,4.6533817,-74.0836331,Colombia,Bogotá,Bogotá,Multiple hospitals in Bogotá
+HDV_029,9.0,Ljunggren,1985,E3,Julio Zawady,10.9027945,-74.1531219,Colombia,Magdalena,Not specified,Julio Zawady
+HDV_030,9.0,Ljunggren,1985,E3,Santa Rosalía,10.8328717,-74.1194519,Colombia,Magdalena,Not specified,Santa Rosalía
+HDV_031,10.0,Soares,1991,E3,Itaituba,-4.2625218,-55.9878139,Brazil,Pará,Itaituba,Sai-Cinza; Kaburuá; Katô
+HDV_032,11.0,Manock,2000,E5,Pastaza,-1.80375701199986,-76.8226023909477,Ecuador,Pastaza,Not specified,Waorani territory; Communities A-D
+HDV_035,15.0,Fonseca,1983,E1,Codajás,-3.8413202,-62.0603444,Brazil,Amazonas,Codajás,NR
+HDV_036,16.0,Bensabath,1983,E1,Boca do Acre,-8.7553487,-67.3930873,Brazil,Amazonas,Boca do Acre,Rural localities along the Purus River and tributaries within Boca do Acre
+HDV_037,18.0,Alvarado-Mora,2011,E3,Amazonas,-2.05943298299991,-71.3247341561122,Colombia,Amazonas,Not specified,Amazon River area
+HDV_038,18.0,Alvarado-Mora,2011,E3,Magdalena,10.1295466420001,-74.5023918668718,Colombia,Magdalena,Not specified,Departmental sampling population
+HDV_040,20.0,Giorgio,2024,E4,Avellaneda,-34.6648394,-58.3628061,Argentina,Buenos Aires,Avellaneda,Hospital Interzonal General de Agudos ‘Dr. Pedro Fiorito’
+HDV_041,21.0,Arboleda,1995,E3,Barcelos,-0.9729214,-62.925635,Brazil,Amazonas,Barcelos,Urban area and two rural villages
+HDV_042,22.0,Lago,2018,E3,Acre,-9.13005876499992,-70.7115981020814,Brazil,Acre,Not specified,State-level sample
+HDV_043,22.0,Lago,2018,E3,Amazonas,-3.81156930949993,-63.4404870618302,Brazil,Amazonas,Not specified,State-level sample
+HDV_044,22.0,Lago,2018,E3,Rondônia,-10.8333389279999,-63.4097100077126,Brazil,Rondônia,Not specified,State-level sample
+HDV_045,22.0,Lago,2018,E3,Roraima,1.84227454700013,-61.1967647142231,Brazil,Roraima,Not specified,State-level sample
+HDV_046,22.0,Lago,2018,E3,Ceará,-5.32068454949993,-39.3665692640126,Brazil,Ceará,Not specified,State-level sample
+HDV_047,22.0,Lago,2018,E3,Pernambuco,-8.3778403739999,-37.9011570621995,Brazil,Pernambuco,Not specified,State-level sample
+HDV_048,22.0,Lago,2018,E3,Goiás,-15.946659333,-50.2597455240585,Brazil,Goiás,Not specified,State-level sample
+HDV_049,22.0,Lago,2018,E3,Mato Grosso,-12.6960533115,-55.3559804268789,Brazil,Mato Grosso,Not specified,State-level sample
+HDV_050,22.0,Lago,2018,E3,Mato Grosso do Sul,-20.6167836954999,-54.78642210943459,Brazil,Mato Grosso do Sul,Not specified,State-level sample
+HDV_051,22.0,Lago,2018,E3,Minas Gerais,-18.5780528079999,-45.1857671325206,Brazil,Minas Gerais,Not specified,State-level sample
+HDV_052,22.0,Lago,2018,E3,Rio de Janeiro,-22.0660525755,-42.0622082380107,Brazil,Rio de Janeiro,Not specified,State-level sample
+HDV_053,22.0,Lago,2018,E3,São Paulo,-22.5459096869999,-49.2123290637153,Brazil,São Paulo,Not specified,State-level sample
+HDV_056,25.0,Cabezas,2020,E3,Yaquerana,-6.0419796,-73.411479,Peru,Loreto,Yaquerana,"14 Matsés communities in the Yavarí, Gálvez, Yaquerana and Chobayacu basins"
+HDV_057,27.0,Dias,1973,E1,Amazonas,-3.81156930949993,-63.4404870618302,Brazil,Amazonas,Not specified,Purus River and tributaries; Santa Cruz/Paciá; Gaivota/Ipixuna; Tocantins/Paciá; Nova Santana/Tapauá; Santa Clara/Purus; São Luís de Cassianã/Purus
+HDV_058,27.0,Dias,1973,E1,Rondônia,-10.8333389279999,-63.4097100077126,Brazil,Rondônia,Not specified,Território Federal de Rondônia; one compatible case from Seringal Boa Vista
+HDV_062,31.0,Andrade,1983,E1,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas,Lábrea,Lábrea and surrounding area
+HDV_063,32.0,Paraná,2008,E2,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas,Lábrea,Lábrea and nearby areas
+HDV_064,33.0,Dias,1985,E1,Carauari,-4.8766426,-66.8961433,Brazil,Amazonas,Carauari,"Carauari, Juruá River"
+HDV_066,33.0,Dias,1985,E1,Cruzeiro do Sul,-7.6362478,-72.6691649,Brazil,Acre,Cruzeiro do Sul,Cruzeiro do Sul
+HDV_067,33.0,Dias,1985,E1,Villavicencio,4.1114595,-73.4967836,Colombia,Meta,Villavicencio,Villavicencio
+HDV_068,33.0,Dias,1985,E1,Iquitos,-3.749365,-73.2444145,Peru,Loreto,Iquitos,Iquitos
+HDV_069,33.0,Dias,1985,E1,Aracataca,10.5906011,-74.1876803,Colombia,Magdalena,Aracataca,Aracataca
+HDV_070,33.0,Dias,1985,E1,Boca do Acre,-8.7553487,-67.3930873,Brazil,Amazonas,Boca do Acre,"Boca do Acre, Purus River"
+HDV_071,33.0,Dias,1985,E1,Contamana,-7.9281369,-75.5229079,Peru,Loreto,Contamana,Contamana
+HDV_072,33.0,Dias,1985,E1,Eirunepé,-6.6567654,-69.866161,Brazil,Amazonas,Eirunepé,"João Pessoa, current Eirunepé; Juruá River"
+HDV_073,33.0,Dias,1985,E1,Boca do Acre,-8.7553487,-67.3930873,Brazil,Amazonas,Boca do Acre,"Boca do Acre, Purus River"
+HDV_075,35.0,Boshell,1965,E1,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas,Lábrea,"Parazinho, Purus River region"
+HDV_076,35.0,Boshell,1965,E1,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas,Lábrea,"Santa Cruz do Paciá, Purus River"
+HDV_077,37.0,Malheiros,2025,E3,Boca do Acre,-8.7553487,-67.3930873,Brazil,Amazonas,Boca do Acre,Urban neighborhoods and rural/riverside communities along the Purus and Acre rivers
+HDV_078,38.0,Villar,2018,E3,Tocantinópolis,-6.3280931,-47.4217673,Brazil,Tocantins,Tocantinópolis,Six Indigenous villages in the Tocantinópolis study area: Prata; Girassol; Mariazinha; Riachinho; Serrinha; Folha Grossa
+HDV_083,46.0,Delfino,2012,E4,"Fortín Mbororé, near Puerto Iguazú",-25.6290587,-54.5787209,Argentina,Misiones,Not explicitly stated,"Fortín Mbororé, near Puerto Iguazú"
+HDV_085,49.0,Pierre,2018,E3,São Paulo,-23.5506507,-46.6333824,Brazil,São Paulo,São Paulo,"Hospital São Paulo, UNIFESP"
+HDV_091,55.0,Fonseca,1988,E3,Amazonas,-3.81156930949993,-63.4404870618302,Brazil,Amazonas,Not specified,"Five villages in Amazonas near the Venezuelan, Colombian and Peruvian borders"
+HDV_092,57.0,Ortiz de Soto,1989,E3,Maracaibo,10.6498095,-71.6443596,Venezuela,Zulia,Maracaibo,Hospital Central Dr. Urquinaona; Hospital General del Sur; blood bank and nephrology services
+HDV_094,59.0,Bensabath,1987,E3,Boca do Acre,-8.7553487,-67.3930873,Brazil,Amazonas,Boca do Acre,Boca do Acre town and district; Purus River region
+HDV_095,60.0,Pereira,2006,E3,Cuiabá,-15.5986686,-56.099130100000004,Brazil,Mato Grosso,Cuiabá,Central Laboratory and STD/AIDS Reference Unit; statewide referral catchment
+HDV_097,65.0,Delfino,2014,E4,Buenos Aires,-34.5121516,-58.5248182,Argentina,Buenos Aires,Buenos Aires,Favaloro Foundation blood bank
+HDV_099,67.0,Hadler,1992,E3,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Perijá Mountains; approximately 30 Yucpa villages
+HDV_100,68.0,Méndez,1989,E3,Abancay,-13.6373482,-72.8788744,Peru,Apurímac,Abancay,Abancay
+HDV_101,68.0,Méndez,1989,E3,Loreto,-4.37007045749993,-74.3116786806068,Peru,Loreto,Not specified,Military garrisons associated with the Iquitos military hospital and frontier posts near Brazil and Colombia
+HDV_102,68.0,Méndez,1989,E3,La Convención,-12.2148388,-73.0109863,Peru,Cusco,La Convención,La Convención
+HDV_103,68.0,Méndez,1989,E3,Monobamba,-11.3607901,-75.3266935,Peru,Junín,Monobamba,Monobamba
+HDV_104,68.0,Méndez,1989,E3,Amazonas,-4.98555302649993,-78.1973416882334,Peru,Amazonas,Not specified,Military garrison in Amazonas Department
+HDV_105,69.0,Hadler,1984,E3,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Perijá Mountains; Chaparro; Mareba; Totayonto; Ipica; Tayaya; Peraya; El Tukuko; Santa Rosa; Kanobapa; Kasmera
+HDV_106,71.0,Cabezas Sánchez,1994,E3,Huanta,-12.5563049,-74.1215201,Peru,Ayacucho,Huanta,Urban area of Huanta; four mixed public schools
+HDV_110,76.0,Strauss,1987,E3,São Paulo,-23.5506507,-46.6333824,Brazil,São Paulo,São Paulo,São Paulo referral/liver-service population
+HDV_111,77.0,Nakano,2001,E5,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Three closely located Yucpa villages in the Perijá region
+HDV_112,79.0,Sugimura,1990,E3,Santa Cruz,-16.9744515469999,-61.5607879055681,Bolivia,Santa Cruz,Not specified,Colonia Okinawa; Colonia San Juan
+HDV_115,82.0,Braga,2014,E5,Manaus,-3.1316333,-59.9825041,Brazil,Amazonas,Manaus,Fundação de Medicina Tropical Dr. Heitor Vieira Dourado (FMT-HVD)
+HDV_116,84.0,Balbuena-Torres,2023,E5,Huanta,-12.5563049,-74.1215201,Peru,Ayacucho,Huanta,Huanta inter-Andean valley
+HDV_117,84.0,Balbuena-Torres,2023,E5,Loreto,-4.37007045749993,-74.3116786806068,Peru,Loreto,Not specified,Datem del Marañón Province; Pastaza and Morona basins
+HDV_118,84.0,Balbuena-Torres,2023,E5,Loreto,-4.37007045749993,-74.3116786806068,Peru,Loreto,Not specified,Datem del Marañón Province; Pastaza and Morona basins
+HDV_119,84.0,Balbuena-Torres,2023,E5,Loreto,-4.37007045749993,-74.3116786806068,Peru,Loreto,Not specified,Requena Province; Gálvez and Yaquirana rivers; Añushiyacu creek
+HDV_124,87.0,di Filippo Villa,2015,E5,Puerto Nariño,-3.779943,-70.3639773,Colombia,Amazonas,Puerto Nariño,Rural communities along the Amazon River and tributaries
+HDV_125,87.0,di Filippo Villa,2015,E5,Leticia,-4.2129211,-69.9425963,Colombia,Amazonas,Leticia,Rural communities in the Leticia area
+HDV_126,87.0,di Filippo Villa,2015,E5,Tarapacá,-2.6092732,-69.9353009,Colombia,Amazonas,Tarapacá,Puerto Nuevo and Ventura
+HDV_127,88.0,Crispim,2014,E5,Manaus,-3.1316333,-59.9825041,Brazil,Amazonas,Manaus,HEMOAM blood bank
+HDV_128,88.0,Crispim,2014,E5,Manaus,-3.1316333,-59.9825041,Brazil,Amazonas,Manaus,"Araujo Lima Hepatitis Outpatient Clinic, Federal University of Amazonas"
+HDV_129,88.0,Crispim,2014,E5,Eirunepé,-6.6567654,-69.866161,Brazil,Amazonas,Eirunepé,"Eirunepé, Juruá Valley"
+HDV_131,90.0,Cabezas,2020,E3,Datem del Marañón,-3.8696069,-76.8303109,Peru,Loreto,Datem del Marañón,Pastaza and Morona river basins
+HDV_132,90.0,Cabezas,2020,E3,Datem del Marañón,-3.8696069,-76.8303109,Peru,Loreto,Datem del Marañón,Pastaza and Morona river basins
+HDV_133,R006,García,2001,E3,Mitú,1.2587328,-70.2366439,Colombia,Vaupés,Mitú,Bocas del Yí; San Luis del Paca / Alto Paca; Puerto Solano and surrounding communities
+HDV_134,R007,Azcárate,2005,E3,Inírida,3.8650368,-67.9259848,Colombia,Guainía,Inírida,Urban neighborhoods of Inírida
+HDV_137,96.0,Kiesslich,2009,E5,Manaus,-3.1316333,-59.9825041,Brazil,Amazonas,Manaus,"Clinical cohort from Manaus, western Brazilian Amazon"
+HDV_139,98.0,Oliveira,2015,E3,Cruzeiro do Sul,-7.6362478,-72.6691649,Brazil,Acre,Cruzeiro do Sul,"Hospital de Dermatologia Sanitária, regional hepatology referral center"
+HDV_142,102.0,Vasconcelos,2024,E3,Amazonas,-3.81156930949993,-63.4404870618302,Brazil,Amazonas,Not specified,Marari region; Alapusi; Castanha/Ahima; Gasolina; Taibrapa
+HDV_146,109.0,Braga,2004,E3,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas,Lábrea,Urban Lábrea; Purus River basin
+HDV_148,111.0,Chang,1997,E3,Vítoc,-11.2101234,-75.3345823,Peru,Junín,Vítoc,Vítoc
+HDV_149,112.0,Indacochea,1997,E3,Cusco,-13.5170887,-71.9785356,Peru,Cusco,Cusco,Hospital Regional MINSA del Cuzco
+HDV_150,113.0,Aguilera,1981,E1,Ciénaga,11.0107899,-74.2516386,Colombia,Magdalena,Ciénaga,Julio Zawady; field investigation also included Santa Rosalía and Varela
+HDV_151,114.0,Villanueva,1992,E3,Julio Zawady,10.9027945,-74.1531219,Colombia,Magdalena,Julio Zawady,Julio Zawady
+HDV_152,114.0,Villanueva,1992,E3,Santa Rosalía,10.8328717,-74.1194519,Colombia,Magdalena,Santa Rosalía,Santa Rosalía
+HDV_153,115.0,Indacochea,1991,E3,Abancay,-13.6373482,-72.8788744,Peru,Apurímac,Abancay,Abancay city
+HDV_158,118.0,Souto,2004,E3,Cotriguaçu,-9.9034364,-58.5658915,Brazil,Mato Grosso,Cotriguaçu,Vila de Nova União; Ouro Verde; Jacaré; surrounding rural communities
+HDV_160,121.0,Ministerio de Sanidad y Asistencia Social de Venezuela,1982,E3,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Western Venezuela; three Yucpa communities affected by the epidemic
+HDV_164,126.0,Blitz-Dorfman,1996,E3,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Aroy; Sierra de Perijá
+HDV_165,126.0,Blitz-Dorfman,1996,E3,Zulia,10.1083819355,-72.4270419571767,Venezuela,Zulia,Not specified,Marewa; Sierra de Perijá
+HDV_166,126.0,Blitz-Dorfman,1996,E3,Maracaibo,10.6498095,-71.6443596,Venezuela,Zulia,Maracaibo,Urban Yukpa community in Maracaibo
+HDV_170,134.0,Montoya-Guzman,2023,E5,Amazonas,-2.05943298299991,-71.3247341561122,Colombia,Amazonas,Not specified,Indigenous populations notified to the national hepatitis B surveillance system
+HDV_171,134.0,Montoya-Guzman,2023,E5,Guaviare,1.78996419950008,-72.3733573302394,Colombia,Guaviare,Not specified,Indigenous populations notified to the national hepatitis B surveillance system
+HDV_172,134.0,Montoya-Guzman,2023,E4,La Guajira,11.4277780005001,-72.5818932929532,Colombia,La Guajira,Not specified,Indigenous populations notified to the national hepatitis B surveillance system
+HDV_173,134.0,Montoya-Guzman,2023,E3,Antioquia,7.15099883100004,-75.4342261735347,Colombia,Antioquia,Not specified,Indigenous populations notified to the national hepatitis B surveillance system
+HDV_174,135.0,Ferreira-Junior,2020,E3,Colniza,-9.4560637,-59.2197132,Brazil,Mato Grosso,Colniza,Três Fronteiras District
+HDV_175,140.0,Da Silva,1996,E3,São Paulo,-23.5506507,-46.6333824,Brazil,São Paulo,São Paulo,University of São Paulo School of Medicine clinical cohort
+HDV_178,147.0,Torres,1991,E3,Alto Orinoco,2.9440856,-65.038285,Venezuela,Amazonas,Alto Orinoco,Ocamo and Mavaca; Upper Orinoco basin
+HDV_179,147.0,Torres,1991,E3,Alto Orinoco,2.9440856,-65.038285,Venezuela,Amazonas,Alto Orinoco,Ocamo and Mavaca; Upper Orinoco basin
+HDV_182,149.0,Braga,2006,E3,Manaus,-3.1316333,-59.9825041,Brazil,Amazonas,Manaus,Fundação de Medicina Tropical do Amazonas
+HDV_185,152.0,Cicero,2016,E5,Porto Velho,-8.7494525,-63.8735438,Brazil,Rondônia,Porto Velho,Regional clinical services
+HDV_186,152.0,Cicero,2016,E5,Manaus,-3.1316333,-59.9825041,Brazil,Amazonas,Manaus,Manaus regional clinical service
+HDV_003,R001,Buitrago García,1991,E1,Concordia,6.0457595,-75.9074199,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico
+HDV_003,R001,Buitrago García,1991,E1,Salgar,5.9631358,-75.9791386,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico
+HDV_003,R001,Buitrago García,1991,E1,Titiribí,6.0633763,-75.79373,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico
+HDV_003,R001,Buitrago García,1991,E1,Ebéjico,6.3265312,-75.7685045,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico
+HDV_022,4.0,Mendes-Correa,2011,E4,São Paulo,-23.5506507,-46.6333824,Brazil,São Paulo,Multiple,São Paulo; São Bernardo do Campo
+HDV_022,4.0,Mendes-Correa,2011,E4,São Bernardo do Campo,-23.7080345,-46.5506747,Brazil,São Paulo,Multiple,São Paulo; São Bernardo do Campo
+HDV_054,23.0,Viana,2005,E3,Assis Brasil,-10.9409203,-69.5672108,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Sena Madureira,-9.0659556,-68.6571058,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Manoel Urbano,-8.838755,-69.2619465,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Santa Rosa,-7.6679711,-72.8124395,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Feijó,-8.1648652,-70.3539579,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Tarauacá,-8.1602019,-70.7665368,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Jordão,-9.1905396,-71.9484803,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Cruzeiro do Sul,-7.6362478,-72.6691649,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Rodrigues Alves,-7.735402,-72.6480581,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Mâncio Lima,-7.6145911,-72.905264,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Porto Walter,-8.2687722,-72.7444458,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_054,23.0,Viana,2005,E3,Marechal Thaumaturgo,-8.9479792,-72.7872614,Brazil,Acre,Multiple,Assis Brasil; Sena Madureira; Manoel Urbano; Santa Rosa; Feijó; Tarauacá; Jordão; Cruzeiro do Sul; Rodrigues Alves; Mâncio Lima; Porto Walter; Marechal Thaumaturgo
+HDV_055,24.0,Ribeiro,2000,E3,Juara,-11.2535587,-57.5080072,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_055,24.0,Ribeiro,2000,E3,Peixoto de Azevedo,-10.2429203,-54.9919857,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_055,24.0,Ribeiro,2000,E3,Sinop,-11.857701,-55.4967824,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_055,24.0,Ribeiro,2000,E3,Tangará da Serra,-14.6213903,-57.4907268,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_055,24.0,Ribeiro,2000,E3,Juruena,-10.3282716,-58.4968918,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_055,24.0,Ribeiro,2000,E3,Cotriguaçu,-9.9034364,-58.5658915,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_055,24.0,Ribeiro,2000,E3,Lucas do Rio Verde,-13.0664609,-55.9196711,Brazil,Mato Grosso,Multiple,Northern/northwestern Mato Grosso; Juara; Peixoto de Azevedo; Sinop; Tangará da Serra; Juruena; Cotriguaçu; Lucas do Rio Verde
+HDV_059,28.0,Gast-Galvis,1945,E1,Zona Bananera: Guacamayal,10.7517179,-74.1597917,Colombia,Magdalena,Multiple,Zona Bananera: Guacamayal; Riofrío; Aracataca; Ciénaga; Orihueca; Santa Marta
+HDV_059,28.0,Gast-Galvis,1945,E1,Aracataca,10.5906011,-74.1876803,Colombia,Magdalena,Multiple,Zona Bananera: Guacamayal; Riofrío; Aracataca; Ciénaga; Orihueca; Santa Marta
+HDV_059,28.0,Gast-Galvis,1945,E1,Ciénaga,11.0107899,-74.2516386,Colombia,Magdalena,Multiple,Zona Bananera: Guacamayal; Riofrío; Aracataca; Ciénaga; Orihueca; Santa Marta
+HDV_059,28.0,Gast-Galvis,1945,E1,Orihueca,10.838994,-74.1676602,Colombia,Magdalena,Multiple,Zona Bananera: Guacamayal; Riofrío; Aracataca; Ciénaga; Orihueca; Santa Marta
+HDV_059,28.0,Gast-Galvis,1945,E1,Santa Marta,11.2320944,-74.1950916,Colombia,Magdalena,Multiple,Zona Bananera: Guacamayal; Riofrío; Aracataca; Ciénaga; Orihueca; Santa Marta
+HDV_060,28.0,Gast-Galvis,1945,E1,Concordia,6.0457595,-75.9074199,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico; Bolívar
+HDV_060,28.0,Gast-Galvis,1945,E1,Salgar,5.9631358,-75.9791386,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico; Bolívar
+HDV_060,28.0,Gast-Galvis,1945,E1,Titiribí,6.0633763,-75.79373,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico; Bolívar
+HDV_060,28.0,Gast-Galvis,1945,E1,Ebéjico,6.3265312,-75.7685045,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico; Bolívar
+HDV_060,28.0,Gast-Galvis,1945,E1,Bolívar,7.128058,-75.101759,Colombia,Antioquia,Multiple,Concordia; Salgar; Titiribí; Ebéjico; Bolívar
+HDV_074,34.0,Andrade,1992,E2,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas; Rondônia; Bahia,Multiple,Lábrea; Porto Velho; Salvador
+HDV_074,34.0,Andrade,1992,E2,Porto Velho,-8.7494525,-63.8735438,Brazil,Amazonas; Rondônia; Bahia,Multiple,Lábrea; Porto Velho; Salvador
+HDV_074,34.0,Andrade,1992,E2,Salvador,-12.9822499,-38.4812772,Brazil,Amazonas; Rondônia; Bahia,Multiple,Lábrea; Porto Velho; Salvador
+HDV_086,51.0,Santos,2016,E4,Axixá,-2.8379465,-44.0561053,Brazil,Maranhão,Multiple,Axixá; Icatu; Humberto de Campos; Morros; Urbano Santos
+HDV_086,51.0,Santos,2016,E4,Icatu,-2.7751942,-44.0643625,Brazil,Maranhão,Multiple,Axixá; Icatu; Humberto de Campos; Morros; Urbano Santos
+HDV_086,51.0,Santos,2016,E4,Humberto de Campos,-2.598282,-43.464877,Brazil,Maranhão,Multiple,Axixá; Icatu; Humberto de Campos; Morros; Urbano Santos
+HDV_086,51.0,Santos,2016,E4,Morros,-2.8652201,-44.0390477,Brazil,Maranhão,Multiple,Axixá; Icatu; Humberto de Campos; Morros; Urbano Santos
+HDV_086,51.0,Santos,2016,E4,Urbano Santos,-3.2036233,-43.3929106,Brazil,Maranhão,Multiple,Axixá; Icatu; Humberto de Campos; Morros; Urbano Santos
+HDV_108,74.0,Frade,2019,E3,Breves,-1.1571039,-50.4382465,Brazil,Pará,Multiple,Breves; Bagre; Curralinho; Melgaço; São Sebastião da Boa Vista; 18 riverside communities in the Marajó Archipelago
+HDV_108,74.0,Frade,2019,E3,Bagre,-1.8994498,-50.2103844,Brazil,Pará,Multiple,Breves; Bagre; Curralinho; Melgaço; São Sebastião da Boa Vista; 18 riverside communities in the Marajó Archipelago
+HDV_108,74.0,Frade,2019,E3,Curralinho,-1.8137876,-49.7980165,Brazil,Pará,Multiple,Breves; Bagre; Curralinho; Melgaço; São Sebastião da Boa Vista; 18 riverside communities in the Marajó Archipelago
+HDV_108,74.0,Frade,2019,E3,Melgaço,-1.803202,-50.714927,Brazil,Pará,Multiple,Breves; Bagre; Curralinho; Melgaço; São Sebastião da Boa Vista; 18 riverside communities in the Marajó Archipelago
+HDV_108,74.0,Frade,2019,E3,São Sebastião da Boa Vista,-1.7182884,-49.5319955,Brazil,Pará,Multiple,Breves; Bagre; Curralinho; Melgaço; São Sebastião da Boa Vista; 18 riverside communities in the Marajó Archipelago
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Macapá,0.0401529,-51.0569588,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Santarém,-2.438489,-54.699611,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Jacareacanga,-6.2196518,-57.758625,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Altamira,-3.204065,-52.209961,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Belém,-1.45056,-48.4682453,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Itaituba,-4.2625218,-55.9878139,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Marabá,-5.3462821,-49.1007401,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_130,89.0,Gomes-Gouvea,2008,E5,Barcarena,-1.5107945,-48.6190679,Brazil,Pará; Amapá,Multiple,Macapá; Santarém; Jacareacanga; Altamira; Belém; Itaituba; Marabá; Barcarena
+HDV_138,97.0,Nunes,2021,E3,Urbano Santos,-3.2036233,-43.3929106,Brazil,Maranhão,Multiple,Urbano Santos; Axixá; Morros; Icatu; Humberto de Campos
+HDV_138,97.0,Nunes,2021,E3,Axixá,-2.8379465,-44.0561053,Brazil,Maranhão,Multiple,Urbano Santos; Axixá; Morros; Icatu; Humberto de Campos
+HDV_138,97.0,Nunes,2021,E3,Morros,-2.8652201,-44.0390477,Brazil,Maranhão,Multiple,Urbano Santos; Axixá; Morros; Icatu; Humberto de Campos
+HDV_138,97.0,Nunes,2021,E3,Icatu,-2.7751942,-44.0643625,Brazil,Maranhão,Multiple,Urbano Santos; Axixá; Morros; Icatu; Humberto de Campos
+HDV_138,97.0,Nunes,2021,E3,Humberto de Campos,-2.598282,-43.464877,Brazil,Maranhão,Multiple,Urbano Santos; Axixá; Morros; Icatu; Humberto de Campos
+HDV_145,104.0,Fonseca,1985,E2,Tapauá,-5.6232283,-63.1879157,Brazil,Amazonas,Multiple,Tapauá; Lábrea; Itacoatiara
+HDV_145,104.0,Fonseca,1985,E2,Lábrea,-7.2613683,-64.7924505,Brazil,Amazonas,Multiple,Tapauá; Lábrea; Itacoatiara
+HDV_145,104.0,Fonseca,1985,E2,Itacoatiara,-3.1477898,-58.4461041,Brazil,Amazonas,Multiple,Tapauá; Lábrea; Itacoatiara
+HDV_147,110.0,Segovia,2002,E3,Vacahuasi,-13.4177132,-73.8525114,Peru,Ayacucho; Apurímac,Multiple,Río Pampas Valley: Llaweccmarca; Vacahuasi; Ninabamba; Ayrabamba; Hatuncusi; Chuyama; Río Blanco; Ahuayro
+HDV_147,110.0,Segovia,2002,E3,Ninabamba,-6.6501099,-78.7875763,Peru,Ayacucho; Apurímac,Multiple,Río Pampas Valley: Llaweccmarca; Vacahuasi; Ninabamba; Ayrabamba; Hatuncusi; Chuyama; Río Blanco; Ahuayro
+HDV_147,110.0,Segovia,2002,E3,Chuyama,-13.3676154,-73.825518400000007,Peru,Ayacucho; Apurímac,Multiple,Río Pampas Valley: Llaweccmarca; Vacahuasi; Ninabamba; Ayrabamba; Hatuncusi; Chuyama; Río Blanco; Ahuayro
+HDV_147,110.0,Segovia,2002,E3,Ahuayro,-13.4958904,-73.8084435,Peru,Ayacucho; Apurímac,Multiple,Río Pampas Valley: Llaweccmarca; Vacahuasi; Ninabamba; Ayrabamba; Hatuncusi; Chuyama; Río Blanco; Ahuayro
+HDV_157,117.0,Rodriguez Bayona,1990,E3,Ampama,-3.2541959,-77.8760076,Peru,Amazonas; Loreto,Multiple,Jimenez Banda; Ampama; Pinglo; El Milagro; Hospital Militar Santa Rosa
+HDV_157,117.0,Rodriguez Bayona,1990,E3,Pinglo,-9.3748651,-75.8745378,Peru,Amazonas; Loreto,Multiple,Jimenez Banda; Ampama; Pinglo; El Milagro; Hospital Militar Santa Rosa
+HDV_157,117.0,Rodriguez Bayona,1990,E3,El Milagro,-5.6376206,-78.55816,Peru,Amazonas; Loreto,Multiple,Jimenez Banda; Ampama; Pinglo; El Milagro; Hospital Militar Santa Rosa
+HDV_163,125.0,Blitz-Dorfman,1994,E3,Kumanda,9.56689,-72.7188334,Venezuela,Zulia,Multiple,Campo Rosario; Karakfiakayek; Bakugbari; Senkaek; Buaksakdari; Kumanda; Río Negro; Saymadoyi; Sierra de Perijá
+HDV_167,129.0,Buitrago,1986,E2,Guacamayal,9.0850678,-74.1707114,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Orihueca,10.838994,-74.1676602,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Aracataca,10.5906011,-74.1876803,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Fundación,10.5155669,-74.1901088,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Santa Marta,11.2320944,-74.1950916,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Ciénaga,11.0107899,-74.2516386,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Fonseca,10.7773005,-72.7985609,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_167,129.0,Buitrago,1986,E2,Riohacha,11.2361913,-72.8820456,Colombia,Magdalena; La Guajira,Multiple,Guacamayal; Río Frío; Orihueca; Aracataca; Fundación; Santa Marta; Ciénaga; Fonseca; Riohacha
+HDV_169,133.0,Fonseca,2004,E3,"Fundação de Medicina Tropical do Amazonas, Manaus",-3.1316333,-59.9825041,Brazil,Amazonas,Multiple / not specified,"Fundação de Medicina Tropical do Amazonas, Manaus; patients native to Amazonas"
+HDV_059,28.0,Gast-Galvis,1945,E1,Riofrío,10.91663,-74.16664,Colombia,Magdalena,Multiple,Zona Bananera: Guacamayal; Riofrío; Aracataca; Ciénaga; Orihueca; Santa Marta
+HDV_147,110.0,Segovia,2002,E3,Ayrabamba,-13.4882,-73.82756,Peru,Ayacucho; Apurímac,Multiple,Río Pampas Valley: Llaweccmarca; Vacahuasi; Ninabamba; Ayrabamba; Hatuncusi; Chuyama; Río Blanco; Ahuayro
+HDV_157,117.0,Rodriguez Bayona,1990,E3,Jimenez Banda,-3.71978,-78.29244,Peru,Amazonas; Loreto,Multiple,Jimenez Banda; Ampama; Pinglo; El Milagro; Hospital Militar Santa Rosa
+HDV_163,125.0,Blitz-Dorfman,1994,E3,Campo Rosario,10.3258,-72.31343,Venezuela,Zulia,Multiple,Campo Rosario; Karakfiakayek; Bakugbari; Senkaek; Buaksakdari; Kumanda; Río Negro; Saymadoyi; Sierra de Perijá
+HDV_163,125.0,Blitz-Dorfman,1994,E3,Saymadoyi,9.600165,-72.9093808,Venezuela,Zulia,Multiple,Campo Rosario; Karakfiakayek; Bakugbari; Senkaek; Buaksakdari; Kumanda; Río Negro; Saymadoyi; Sierra de Perijá
+HDV_163,125.0,Blitz-Dorfman,1994,E3,"Indigenous communities, Sierra de Perijá",9.927163990003,-72.069110369714,Venezuela,Zulia,Multiple,Campo Rosario; Karakfiakayek; Bakugbari; Senkaek; Buaksakdari; Kumanda; Río Negro; Saymadoyi; Sierra de Perijá
+HDV_181,148.0,Duarte,2010,E3,"Indigenous communities, Amazonas",3.369318096416,-65.948971334987,Venezuela,Amazonas,Multiple,Hokotopiwei-theri; Yaurawei-theri; Irokai-theri; Hasupiwei-theri
+85.0_Araçatuba,85.0,,,E3,,-21.2089,-50.4328,Brazil,São Paulo,Araçatuba,Araçatuba
+85.0_Marília,85.0,,,E3,,-22.2139,-49.9458,Brazil,São Paulo,Marília,Marília
+85.0_Presidente_Prudente,85.0,,,E3,,-22.1225,-51.3883,Brazil,São Paulo,Presidente Prudente,Presidente Prudente
+85.0_Catanduva,85.0,,,E3,,-21.138,-48.973,Brazil,São Paulo,Catanduva,Catanduva
+85.0_Fernandópolis,85.0,,,E3,,-20.2839,-50.2466,Brazil,São Paulo,Fernandópolis,Fernandópolis
+85.0_Santa_Fe_do_Sul,85.0,,,E3,,-20.2108,-50.9258,Brazil,São Paulo,Santa Fé do Sul,Santa Fé do Sul
+85.0_Sao_Jose_do_Rio_Preto,85.0,,,E3,,-20.8113,-49.3758,Brazil,São Paulo,São José do Rio Preto,São José do Rio Preto
+161.0_Peru_Yavari,161.0,,,E5,,-4.18961,-70.51407,Peru,,,Yavari River
+161.0_Peru_Curaray,161.0,,,E5,,-2.36083,-74.09139,Peru,Loreto,,Curaray River
+161.0_Colombia_Julio_Zawady,161.0,,,E5,,10.9028,-74.15312,Colombia,Magdalena,Julio Zawady,Julio Zawady
+101.0_R_io_Santiago,101.0,Cabezas,2006,E3,,-3.71872,-77.76441,Peru,Multiple / Peruvian Amazon,Multiple,Río Santiago
+101.0_R_io_Morona,101.0,Cabezas,2006,E3,,-4.5,-77.13917,Peru,Multiple / Peruvian Amazon,Multiple,Río Morona
+101.0_R_io_Pastaza,101.0,Cabezas,2006,E3,,-4.91667,-76.4,Peru,Multiple / Peruvian Amazon,Multiple,Río Pastaza
+101.0_R_io_Napo,101.0,Cabezas,2006,E3,,-2.44226,-73.74417,Peru,Multiple / Peruvian Amazon,Multiple,Río Napo
+101.0_R_io_Tigre,101.0,Cabezas,2006,E3,,-4.48451,-74.06877,Peru,Multiple / Peruvian Amazon,Multiple,Río Tigre
+101.0_R_io_Putumayo,101.0,Cabezas,2006,E3,,-2.45028,-72.66846,Peru,Multiple / Peruvian Amazon,Multiple,Río Putumayo
+101.0_R_io_Ucayali,101.0,Cabezas,2006,E6,,-4.89531,-73.67466,Peru,Multiple / Peruvian Amazon,Multiple,Río Ucayali
+101.0_R_io_Tambopata,101.0,Cabezas,2006,E6,,-12.64637,-69.1943,Peru,Multiple / Peruvian Amazon,Multiple,Río Tambopata
+101.0_R_io_Madre_de_Dios,101.0,Cabezas,2006,E6,,-12.28333,-70.86667,Peru,Multiple / Peruvian Amazon,Multiple,Río Madre de Dios
+101.0_R_io_Urubamba,101.0,Cabezas,2006,E3,,-11.68722,-72.99917,Peru,Multiple / Peruvian Amazon,Multiple,Río Urubamba
+101.0_R_io_Apur_imac,101.0,Cabezas,2006,E6,,-12.27649,-73.97234,Peru,Multiple / Peruvian Amazon,Multiple,Río Apurímac
+101.0_R_io_Mayo_Huallaga_,101.0,Cabezas,2006,E6,,-6.58118,-76.27991,Peru,Multiple / Peruvian Amazon,Multiple,Río Mayo (Huallaga)
+103.0_Buenos_Aires_blood_donors,103.0,Fay,1987,E3,,-34.6037,-58.3816,Argentina,Not specified,Buenos Aires,Blood-donation service in Buenos Aires
+103.0_C_ordoba_blood_donors,103.0,Fay,1987,E3,,-31.4201,-64.1888,Argentina,Not specified,Córdoba,Blood-donation service in Córdoba
+103.0_La_Plata_blood_donors,103.0,Fay,1987,E3,,-34.9205,-57.9536,Argentina,Not specified,La Plata,Blood-donation service in La Plata
+103.0_Rosario_blood_donors,103.0,Fay,1987,E3,,-32.9442,-60.6505,Argentina,Not specified,Rosario,Blood-donation service in Rosario
+103.0_Tucum_an_blood_donors,103.0,Fay,1987,E6,,-26.8083,-65.2176,Argentina,Not specified,Tucumán,Blood-donation service in Tucumán
+142.0_Valle_del_R_io_Apur_imac,142.0,Instituto Nacional de Salud,2003,E6,,-12.62,-73.79,Peru,Ayacucho,Multiple,Valle del Río Apurímac
+142.0_Quillabamba_La_Convenci_on_and_surrounding_surveillance_area,142.0,Instituto Nacional de Salud,2003,E3,,-12.8634,-72.693,Peru,Cusco,Multiple,Quillabamba / La Convención and surrounding surveillance area
+142.0_Alto_Huallaga_surveillance_area,142.0,Instituto Nacional de Salud,2003,E3,,-9.2984000000000009,-76.0003,Peru,Huánuco,Multiple,Alto Huallaga surveillance area
+150.0_Boca_do_Acre,150.0,Gomes-Gouvêa,2009,E5,,-8.75222,-67.39778,Brazil,Amazonas,Boca do Acre,Boca do Acre
+150.0_Pauini,150.0,Gomes-Gouvêa,2009,E5,,-7.7122,-66.9998,Brazil,Amazonas,Pauini,Pauini
+150.0_Sena_Madureira,150.0,Gomes-Gouvêa,2009,E5,,-9.06341,-68.67245,Brazil,Acre,Sena Madureira,Sena Madureira
+42.0_Urbano_Santos_HDV-8,42.0,Barros,2011,E4,,-3.21,-43.4,Brazil,Maranhão,Urbano Santos,Urbano Santos
+42.0_S_ao_Lu_is_HDV-3,42.0,Barros,2011,E5,,-2.53,-44.3,Brazil,Maranhão,São Luís,São Luís
+63.0_Cruzeiro_do_Sul_HDV1,63.0,Paraná,2006,E4,,-7.63,-72.67,Brazil,Acre,Cruzeiro do Sul,Cruzeiro do Sul
+63.0_Cruzeiro_do_Sul_HDV3,63.0,Paraná,2006,E5,,-7.63,-72.67,Brazil,Acre,Cruzeiro do Sul,Cruzeiro do Sul
+52.0_Rio_Branco_E3,52.0,Melo da Silva,2019,E3,,-9.9754,-67.8249,Brazil,Acre,Rio Branco,Viral Hepatitis Referral Center of Rio Branco
+52.0_Rio_Branco_HDV1,52.0,Melo da Silva,2019,E4,,-9.9754,-67.8249,Brazil,Acre,Rio Branco,Viral Hepatitis Referral Center of Rio Branco
+52.0_Rio_Branco_HDV5,52.0,Melo da Silva,2019,E4,,-9.9754,-67.8249,Brazil,Acre,Rio Branco,Viral Hepatitis Referral Center of Rio Branco
+52.0_Rio_Branco_HDV3,52.0,Melo da Silva,2019,E5,,-9.9754,-67.8249,Brazil,Acre,Rio Branco,Viral Hepatitis Referral Center of Rio Branco
+75.0_Porto_Velho_HDV1,75.0,Botelho-Souza,2015,E4,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Research Center for Tropical Medicine of Rondônia (CEPEM)
+75.0_Porto_Velho_HDV3,75.0,Botelho-Souza,2015,E5,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Research Center for Tropical Medicine of Rondônia (CEPEM)
+81.0_Porto_Velho_HDV1,81.0,Castro e Silva,2024,E4,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Specialized Viral Hepatitis Outpatient Clinic / CEPEM
+81.0_Porto_Velho_HDV3,81.0,Castro e Silva,2024,E5,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Specialized Viral Hepatitis Outpatient Clinic / CEPEM
+93.0_Sao_Paulo_HDV5b,93.0,Angelice,2024,E4,,-23.5505,-46.6333,Brazil,São Paulo,São Paulo,São Paulo city
+93.0_Sao_Paulo_HDV8c,93.0,Angelice,2024,E4,,-23.5505,-46.6333,Brazil,São Paulo,São Paulo,São Paulo city
+99.0_Ayacucho_department_E3,99.0,Cabezas,2020,E3,,-13.1631,-74.2236,Peru,Ayacucho,Not specified,Ayacucho Department — representative mapping point
+99.0_Loreto_department_E3,99.0,Cabezas,2020,E3,,-3.7437,-73.2516,Peru,Loreto,Not specified,Loreto Department — representative mapping point
+119.0_Porto_Velho_E3,119.0,Ton,2025,E3,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Porto Velho
+119.0_Ariquemes_E3,119.0,Ton,2025,E3,,-9.9133,-63.0408,Brazil,Rondônia,Ariquemes,Ariquemes
+119.0_Guajara_Mirim_E3,119.0,Ton,2025,E3,,-10.7836,-65.3394,Brazil,Rondônia,Guajará-Mirim,Guajará-Mirim
+66.0_Ariquemes_HDV3_E5,66.0,Roca,2024,E5,,-9.9077,-63.0331,Brazil,Rondônia,Ariquemes,Ariquemes
+66.0_Canutama_HDV3_E5,66.0,Roca,2024,E5,,-6.533,-64.3835,Brazil,Amazonas,Canutama,Canutama
+66.0_Guajar_a_Mirim_HDV3_E5,66.0,Roca,2024,E5,,-10.7828,-65.3394,Brazil,Rondônia,Guajará-Mirim,Guajará-Mirim
+66.0_L_abrea_HDV3_E5,66.0,Roca,2024,E5,,-7.2614,-64.7925,Brazil,Amazonas,Lábrea,Lábrea
+66.0_Manicor_e_HDV3_E5,66.0,Roca,2024,E5,,-5.8092,-61.3003,Brazil,Amazonas,Manicoré,Manicoré
+66.0_Nova_Uni_ao_HDV3_E5,66.0,Roca,2024,E5,,-10.9039,-62.5608,Brazil,Rondônia,Nova União,Nova União
+66.0_Porto_Velho_HDV3_E5,66.0,Roca,2024,E5,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Porto Velho
+66.0_Vilhena_HDV3_E5,66.0,Roca,2024,E5,,-12.7406,-60.1458,Brazil,Rondônia,Vilhena,Vilhena
+29.0_Porto_Velho_E1,29.0,De Paola,1967,E1,,-8.7608,-63.8999,Brazil,Rondônia,Porto Velho,Porto Velho
+29.0_Vila_de_Rondonia_Ji_Parana_E1,29.0,De Paola,1967,E1,,-10.8853,-61.9517,Brazil,Rondônia,Ji-Paraná,Vila de Rondônia (present-day Ji-Paraná)
+No2_Caracas_E3,No2,Machado,1991,E3,,10.4806,-66.9036,Venezuela,Distrito Capital,Caracas,Caracas; documented residence of the anti-HDV-positive patient
+No1_E6_Huanta,No1,Sjogren,1991,E6,Huanta,-12.5563049,-74.1215201,Peru,Ayacucho,Huanta,Andean population
+No1_E6_Huanta_1,No1,Sjogren,1991,E6,Huanta,-12.5563049,-74.1215201,Peru,Ayacucho,Huanta,Local hospital
+9.0_E6_Bogot_a,9.0,Ljunggren,1985,E6,Bogotá,4.6533817,-74.0836331,Colombia,Bogotá,Bogotá,Blood bank; pediatric hospital; hospital staff
+9.0_E6_Aracataca,9.0,Ljunggren,1985,E6,Aracataca,10.5906011,-74.1876803,Colombia,Magdalena,Aracataca,Aracataca
+38.0_E6_Tocantin_opolis,38.0,Villar,2018,E6,Tocantinópolis,-6.3280931,-47.4217673,Brazil,Tocantins,Tocantinópolis,Cacau; Mumbuco; Bela Vista; Urban block 18; Urban block 22; Tocantinópolis downtown
+62.0_E6_S_ao_Paulo,62.0,Ferraz,1985,E6,São Paulo,-23.5506507,-46.6333824,Brazil,São Paulo,São Paulo,"Ambulatório de Dermatologia, Escola Paulista de Medicina"
+64.0_E6_Caracas,64.0,Debis,1989,E6,Caracas,10.5060934,-66.9146008,Venezuela,Capital District,Caracas,CECOIC / clinical immunology service
+105.0_E6_S_ao_Paulo,105.0,Lafer,2022,E6,São Paulo,-23.5506507,-46.6333824,Brazil,Multiple,São Paulo (recruitment site),UNIFESP Native American Outpatient Clinic and CASAI São Paulo
+114.0_E6_Aracataca,114.0,Villanueva,1992,E6,Aracataca,10.5906011,-74.1876803,Colombia,Magdalena,Aracataca,Aracataca
+154.0_E6_Caracas,154.0,De Márquez,1993,E6,Caracas,10.5060934,-66.9146008,Venezuela,Distrito Federal / Área Metropolitana de Caracas,Caracas,Catia; Propatria; Lomas de Urdaneta; Ciudad Universitaria/Los Chaguaramos
+107.0_E6_Juruti,107.0,Nunes,2010,E6,Juruti,-2.622814,-56.22127,Brazil,Pará,Juruti,Unidade Mista de Saúde Francisco Barros
+R002_E6_Urrao_Punta_Ocaido,R002,Espinal,1998,E6,Urrao,6.337168307301199,-76.2743857090809,Colombia,Antioquia,Urrao,Punta Ocaidó
+111.0_E6_Pichanaki,111.0,Chang,1997,E6,Pichanaki,-11.026252613611213,-74.86912549400793,Peru,Junín,Pichanaki,Pichanaki
+111.0_E6_Palcazu_Iscozacin,111.0,Chang,1997,E6,Palcazú,-10.243441173124172,-75.26959690718564,Peru,Pasco,Palcazú,Iscozacín
+114.0_E6_Santa_Marta,114.0,Villanueva,1992,E6,Santa Marta,11.121245330114176,-73.88494312617478,Colombia,Magdalena,Santa Marta,Santa Marta; Hospital San Juan de Dios blood bank
+130.0_E6_Rio_de_Janeiro,130.0,Bottecchia,2015,E6,Rio de Janeiro,-22.923242484229434,-43.450960476076816,Brazil,Rio de Janeiro,Rio de Janeiro,Maracanã Stadium construction site
+136.0_E6_Rio_de_Janeiro,136.0,Oliveira,1999,E6,Rio de Janeiro,-22.923242484229434,-43.450960476076816,Brazil,Rio de Janeiro,Rio de Janeiro,Drug-treatment centers and community/drug-scene recruitment sites in Rio de Janeiro and Greater Rio
+No1_E6_Lima,No1,Sjogren,1991,E6,Lima,-12.05114,-77.04857,Peru,Lima,Lima,Urban population
+116.0_E6_Recife_blood_donors,116.0,Rabelo Filho,1990,E6,Recife,-8.039339,-34.93309,Brazil,Pernambuco,Recife,HEMOPE - Fundação Centro de Hematologia e Hemoterapia de Pernambuco
+116.0_E6_Recife_chronic_liver,116.0,Rabelo Filho,1990,E6,Recife,-8.039339,-34.93309,Brazil,Pernambuco,Recife,Three hospitals in Recife
+111.0_E6_Vitoc_San_Vicente,111.0,Chang,1997,E6,Vitoc,-11.26005,-75.24474,Peru,Junín,Vitoc,San Vicente mining settlement
+2.0_E6_Cochabamba_urban,2.0,León,1999,E6,Cochabamba,-17.42513,-66.16868,Bolivia,Cochabamba,Cochabamba,Urban primary-care populations
+2.0_E6_Takapi_Punata,2.0,León,1999,E6,Punata,-17.54925,-65.83143,Bolivia,Cochabamba,Punata,Takapi
+2.0_E6_Tapakari,2.0,León,1999,E6,Tapacarí,-17.57083,-66.6515,Bolivia,Cochabamba,Tapacarí,Tapakari
+13.0_E6_Paranatinga_Novo_Repartimento,13.0,Soares,1994,E6,Novo Repartimento,-4.502839,-50.27155,Brazil,Pará,Novo Repartimento,Aldeia Paranatinga
+18.0_E6_Quibdo,18.0,Alvarado-Mora,2011,E6,Quibdó,5.944224,-76.65452,Colombia,Chocó,Quibdó,Departmental sampling population
+18.0_E6_San_Andres,18.0,Alvarado-Mora,2011,E6,San Andrés,12.542735527023119,-81.7178037848484,Colombia,San Andrés Islands,San Andrés,Departmental/island sampling population
+65.0_E6_Posadas,65.0,Delfino,2014,E6,Posadas,-27.3833,-55.8833,Argentina,Misiones,Posadas,Central Blood Bank of Misiones Province
+108.0_E6_1995_Apyterewa,108.0,Nunes,2007,E6,Apyterewa village,-5.555944,-52.6735,Brazil,Pará,Altamira,Apyterewa village
+108.0_E6_1995_Xingu,108.0,Nunes,2007,E6,Xingu village,-5.606389,-52.689028,Brazil,Pará,Altamira,Xingu village
+108.0_E6_2004_Apyterewa,108.0,Nunes,2007,E6,Apyterewa village,-5.555944,-52.6735,Brazil,Pará,Altamira,Apyterewa village
+108.0_E6_2004_Xingu,108.0,Nunes,2007,E6,Xingu village,-5.606389,-52.689028,Brazil,Pará,Altamira,Xingu village
+153.0_E6_Labrea,153.0,Simonetti,2002,E6,Lábrea,-7.26,-64.8,Brazil,Amazonas,Lábrea,Lábrea
+153.0_E6_Benjamin_Constant,153.0,Simonetti,2002,E6,Benjamin Constant,-5.427464,-70.27589,Brazil,Amazonas,Benjamin Constant,Benjamin Constant
+2.0_E6_Trinitarios_Santisima_Trinidad,2.0,León,1999,E6,Santísima Trinidad,-16.61591,-65.76537,Bolivia,Cochabamba,Villa Tunari,Santísima Trinidad
+2.0_E6_Aroma_Puerto_Aroma,2.0,León,1999,E6,Puerto Aroma,-17.12431,-65.17914,Bolivia,Cochabamba,Shinahota,Puerto Aroma
+2.0_E6_Yuki_Chimore,2.0,León,1999,E6,"Yuki camp, Chimoré River",-16.783333,-64.947222,Bolivia,Cochabamba,Puerto Villarroel,Upper Chimoré River
+40.0_E6_Metuktire,40.0,Azevedo,1996,E6,Metuktire village,-10.338333,-53.038056,Brazil,Mato Grosso,Peixoto de Azevedo,Metuktire village

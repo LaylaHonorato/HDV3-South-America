@@ -1,0 +1,97 @@
+year,state,existing_all_roads_km,paved_non_dirt_km,unpaved_dirt_km,planned_km,traversia_km,source_file,source_version,snapshot_month,snapshot_note
+1983,AC,1185.0,186.0,999.0,434.0,,PNV1983 PDFs,1983,,Previously validated series
+1983,AM,2469.5,850.1,1619.4,3838.5,,PNV1983 PDFs,1983,,Previously validated series
+1983,RO,1420.6,119.0,1301.6,465.2,,PNV1983 PDFs,1983,,Previously validated series
+1994,AC,1160.0,298.0,862.0,464.0,,PNV1994.xlsx,1994,,Previously validated series
+1994,AM,2588.9,857.3,1731.6,3586.5,,PNV1994.xlsx,1994,,Previously validated series
+1994,RO,1715.3,1167.7,547.6,233.4,,PNV1994.xlsx,1994,,Previously validated series
+1996,AC,1153.6,291.6,862.0,464.0,,PNV1996.xlsx,1996,,Previously validated series
+1996,AM,2588.4,192.4,2396.0,3586.5,,PNV1996.xlsx,1996,,Previously validated series
+1996,RO,1727.0,1233.8,493.2,233.4,,PNV1996.xlsx,1996,,Previously validated series
+1998,AC,1224.6,456.6,768.0,411.0,,PNV1998.xlsx,1998,,Previously validated series
+1998,AM,2599.1,531.2,2067.9,3575.8,,PNV1998.xlsx,1998,,Previously validated series
+1998,RO,1802.8,1253.8,549.0,139.6,,PNV1998.xlsx,1998,,Previously validated series
+1999,AC,1201.4,484.6,716.8,411.0,,PNV1999.xlsx,1999,,Previously validated series
+1999,AM,2602.9,535.0,2067.9,3567.8,,PNV1999.xlsx,1999,,Previously validated series
+1999,RO,1802.8,1253.8,549.0,139.6,,PNV1999.xlsx,1999,,Previously validated series
+2000,AC,1208.4,484.6,723.8,400.0,,PNV2000.xlsx,2000,,Previously validated series
+2000,AM,2602.9,535.0,2067.9,3567.8,,PNV2000.xlsx,2000,,Previously validated series
+2000,RO,1802.8,1253.8,549.0,139.6,,PNV2000.xlsx,2000,,Previously validated series
+2001,AC,1208.4,484.6,723.8,400.0,,PNV2001.xlsx,2001,,Previously validated series
+2001,AM,2492.7,354.1,2138.6,3678.0,,PNV2001.xlsx,2001,,Previously validated series
+2001,RO,1802.8,1253.8,549.0,139.6,,PNV2001.xlsx,2001,,Previously validated series
+2002,AC,1218.5,501.7,716.8,400.0,,PNV2002.xlsx,2002,,Previously validated series
+2002,AM,2492.7,292.3,2200.4,3678.0,,PNV2002.xlsx,2002,,Previously validated series
+2002,RO,1809.5,1260.5,549.0,139.6,,PNV2002.xlsx,2002,,Previously validated series
+2003,AC,1218.5,501.7,716.8,400.0,,PNV2003.xlsx,2003,,Previously validated series
+2003,AM,2492.7,292.3,2200.4,3678.0,,PNV2003.xlsx,2003,,Previously validated series
+2003,RO,1809.5,1260.5,549.0,139.6,,PNV2003.xlsx,2003,,Previously validated series
+2004,AC,1218.5,501.7,716.8,400.0,,PNV2004.xlsx,2004,,Previously validated series
+2004,AM,2503.4,292.3,2211.1,3678.0,,PNV2004.xlsx,2004,,Previously validated series
+2004,RO,1804.5,1283.5,521.0,69.5,,PNV2004.xlsx,2004,,Previously validated series
+2005,AC,1218.5,501.7,716.8,400.0,,PNV2005.xlsx,2005,,Previously validated series
+2005,AM,2503.4,292.3,2211.1,3678.0,,PNV2005.xlsx,2005,,Previously validated series
+2005,RO,1814.5,1352.5,462.0,64.5,,PNV2005.xlsx,2005,,Previously validated series
+2006,AC,1218.5,501.7,716.8,400.1,,PNV2006.xlsx,2006,,Previously validated series
+2006,AM,2503.4,292.3,2211.1,3678.0,,PNV2006.xlsx,2006,,Previously validated series
+2006,RO,1814.5,1352.5,462.0,64.5,,PNV2006.xlsx,2006,,Previously validated series
+2007,AC,1181.0,752.2,428.8,443.7,,PNV2007.xlsx,2007,,Previously validated series
+2007,AM,2488.4,429.0,2059.4,3705.3,,PNV2007.xlsx,2007,,Previously validated series
+2007,RO,1820.1,1346.1,474.0,88.5,,PNV2007.xlsx,2007,,Previously validated series
+2008,AC,1179.5,948.1,231.4,443.7,,PNV2008.xlsx,2008,,Previously validated series
+2008,AM,2481.0,461.0,2020.0,3673.3,,PNV2008.xlsx,2008,,Previously validated series
+2008,RO,1870.7,1363.3,507.4,91.3,,PNV2008.xlsx,2008,,Previously validated series
+2009,AC,1181.8,950.4,231.4,443.7,,PNV2009.xlsx,2009,,Previously validated series
+2009,AM,2481.0,477.0,2004.0,3673.3,,PNV2009.xlsx,2009,,Previously validated series
+2009,RO,1880.6,1389.5,491.1,128.5,,PNV2009.xlsx,2009,,Previously validated series
+2010,AC,1181.8,950.4,231.4,443.7,,PNV2010.xlsx,2010,,Previously validated series
+2010,AM,2481.0,497.4,1983.6,3673.3,,PNV2010.xlsx,2010,,Previously validated series
+2010,RO,1880.6,1389.5,491.1,288.5,,PNV2010.xlsx,2010,,Previously validated series
+2011,AC,1181.4,945.5,235.9,443.7,0.4,SNV_2011.xlsx,2011,,Annual SNV workbook
+2011,AM,2481.0,497.4,1983.6,3673.3,15.7,SNV_2011.xlsx,2011,,Annual SNV workbook
+2011,RO,1830.6,1390.5,440.1,445.6,1.9,SNV_2011.xlsx,2011,,Annual SNV workbook
+2012,AC,1181.4,945.5,235.9,443.7,0.4,SNV_2012.xlsx,2012,,Annual SNV workbook
+2012,AM,2481.8,639.4,1842.4,3673.3,14.9,SNV_2012.xlsx,2012,,Annual SNV workbook
+2012,RO,1830.6,1429.9,400.7,445.6,1.9,SNV_2012.xlsx,2012,,Annual SNV workbook
+2013,AC,1181.4,945.5,235.9,443.7,0.4,SNV_2013.xlsx,2013,,Annual SNV workbook
+2013,AM,2481.8,639.4,1842.4,3673.3,14.9,SNV_2013.xlsx,2013,,Annual SNV workbook
+2013,RO,1830.6,1429.9,400.7,445.6,1.9,SNV_2013.xlsx,2013,,Annual SNV workbook
+2014,AC,1181.4,945.5,235.9,443.7,0.4,SNV_2014.xlsx,2014,,Annual SNV workbook
+2014,AM,2481.8,639.4,1842.4,3673.3,14.9,SNV_2014.xlsx,2014,,Annual SNV workbook
+2014,RO,1830.6,1429.9,400.7,446.5,1.9,SNV_2014.xlsx,2014,,Annual SNV workbook
+2015,AC,1181.4,945.5,235.9,443.7,0.4,SNV_201503A.xls,201503A,3,Latest available SNV release in calendar year
+2015,AM,2300.3,630.6,1669.7,3855.2,14.5,SNV_201503A.xls,201503A,3,Latest available SNV release in calendar year
+2015,RO,1952.5,1839.7,112.8,323.3,1.2,SNV_201503A.xls,201503A,3,Latest available SNV release in calendar year
+2016,AC,1147.9,907.0,240.9,503.0,1.6,SNV_201612A.xls,201612A,12,Latest available SNV release in calendar year
+2016,AM,2336.1,630.6,1705.5,3803.4,30.5,SNV_201612A.xls,201612A,12,Latest available SNV release in calendar year
+2016,RO,2002.8,1906.4,96.4,354.8,1.2,SNV_201612A.xls,201612A,12,Latest available SNV release in calendar year
+2017,AC,1149.3,908.4,240.9,503.0,0.2,SNV_201710B.xls,201710B,10,Latest available SNV release in calendar year
+2017,AM,2336.1,703.2,1632.9,3803.4,30.5,SNV_201710B.xls,201710B,10,Latest available SNV release in calendar year
+2017,RO,2117.7,1884.6,233.1,165.0,1.2,SNV_201710B.xls,201710B,10,Latest available SNV release in calendar year
+2018,AC,1177.6,1171.2,6.4,480.7,0.2,SNV_201811A.xls,201811A,11,Latest available SNV release in calendar year
+2018,AM,2337.1,704.2,1632.9,3801.4,30.5,SNV_201811A.xls,201811A,11,Latest available SNV release in calendar year
+2018,RO,2117.7,1884.6,233.1,165.3,1.2,SNV_201811A.xls,201811A,11,Latest available SNV release in calendar year
+2019,AC,1177.6,1177.6,0.0,480.7,0.2,SNV_201910A.xls,201910A,10,Latest available SNV release in calendar year
+2019,AM,2369.9,737.0,1632.9,3769.8,30.5,SNV_201910A.xls,201910A,10,Latest available SNV release in calendar year
+2019,RO,1941.3,1844.9,96.4,341.7,1.2,SNV_201910A.xls,201910A,10,Latest available SNV release in calendar year
+2020,AC,1177.6,1177.6,0.0,475.17,0.24,SNV_202010A.xls,202010A,10,Latest available SNV release in calendar year
+2020,AM,2218.1,715.9,1502.2,3921.6,30.5,SNV_202010A.xls,202010A,10,Latest available SNV release in calendar year
+2020,RO,1872.2,1789.4,82.8,410.8,1.2,SNV_202010A.xls,202010A,10,Latest available SNV release in calendar year
+2021,AC,1177.6,1177.6,0.0,475.17,0.24,SNV_202110A.xls,202110A,10,Latest available SNV release in calendar year
+2021,AM,2218.1,771.3,1446.8,3921.6,30.5,SNV_202110A.xls,202110A,10,Latest available SNV release in calendar year
+2021,RO,1872.2,1789.4,82.8,410.8,1.2,SNV_202110A.xls,202110A,10,Latest available SNV release in calendar year
+2022,AC,1173.96,1173.96,0.0,473.17,0.24,SNV_202210C.xls,202210C,10,Latest available SNV release in calendar year
+2022,AM,2319.7,723.0,1596.7,3756.8,30.5,SNV_202210C.xls,202210C,10,Latest available SNV release in calendar year
+2022,RO,1952.2,1869.4,82.8,410.8,1.2,SNV_202210C.xls,202210C,10,Latest available SNV release in calendar year
+2023,AC,1173.96,1173.96,0.0,473.17,0.2,SNV_202310A.xls,202310A,10,Latest available SNV release in calendar year
+2023,AM,2319.7,723.0,1596.7,3756.8,30.5,SNV_202310A.xls,202310A,10,Latest available SNV release in calendar year
+2023,RO,2067.1,1975.4,91.7,295.9,1.2,SNV_202310A.xls,202310A,10,Latest available SNV release in calendar year
+2024,AC,1173.96,1173.96,0.0,471.47,0.2,SNV_202410A.xls,202410A,10,Latest available SNV release in calendar year
+2024,AM,2171.9,724.9,1447.0,3904.1,30.5,SNV_202410A.xls,202410A,10,Latest available SNV release in calendar year
+2024,RO,2072.0,2017.4,54.6,295.9,0.0,SNV_202410A.xls,202410A,10,Latest available SNV release in calendar year
+2025,AC,1174.0,1174.0,0.0,471.5,0.2,SNV_202511A.xls,202511A,11,Latest available SNV release in calendar year
+2025,AM,2171.9,724.9,1447.0,3904.1,30.5,SNV_202511A.xls,202511A,11,Latest available SNV release in calendar year
+2025,RO,2071.9,2017.3,54.6,295.9,0.0,SNV_202511A.xls,202511A,11,Latest available SNV release in calendar year
+2026,AC,1174.0,1174.0,0.0,471.5,0.2,SNV_202607A.xls,202607A,7,Latest available SNV release in calendar year
+2026,AM,2171.9,724.9,1447.0,3904.1,30.5,SNV_202607A.xls,202607A,7,Latest available SNV release in calendar year
+2026,RO,2071.9,2017.3,54.6,295.9,0.0,SNV_202607A.xls,202607A,7,Latest available SNV release in calendar year
